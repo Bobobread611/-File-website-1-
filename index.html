@@ -39,11 +39,29 @@
       margin: 0;
     }
 
+    .button-stack {
+      display: flex;
+      flex: 0 0 96px;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+    }
+
+    .button-prompt {
+      font-size: 0.9rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .button-arrow {
+      font-size: 1.5rem;
+      line-height: 1;
+    }
+
     .sound-button {
       display: inline-block;
       width: 96px;
       height: 96px;
-      flex: 0 0 96px;
       margin: 0;
       padding: 0;
       border: 0;
@@ -70,10 +88,14 @@
   <div class="text-button-row">
     <p>Luffy Is Great
      LUFFYYYY!!!</p>
-    <button class="sound-button" type="button" aria-label="Play Luffy sound"
-      onclick="document.getElementById('sound').play()">
-      Luffy
-    </button>
+    <div class="button-stack">
+      <span class="button-prompt">Click here</span>
+      <span class="button-arrow" aria-hidden="true">&darr;</span>
+      <button class="sound-button" type="button" aria-label="Play Luffy sound"
+        onclick="document.getElementById('sound').play()">
+        Luffy
+      </button>
+    </div>
   </div>
   <audio id="sound" src="sound.mp3.mp3" preload="auto"></audio>
   <img src="image.jpg" alt="Luffy smiling under his straw hat">
