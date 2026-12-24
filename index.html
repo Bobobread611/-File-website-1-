@@ -29,23 +29,19 @@
 
     .sound-button {
       display: block;
-      width: 168px;
-      height: 168px;
       margin: 1.5rem auto;
-      padding: 8px;
+      padding: 12px 28px;
       border: 0;
-      border-radius: 50%;
+      border-radius: 6px;
       background: #e11d2e;
-      box-shadow: 0 4px 12px rgb(0 0 0 / 20%);
+      color: #ffffff;
+      font: inherit;
+      font-weight: 700;
       cursor: pointer;
     }
 
-    .sound-button img {
-      width: 100%;
-      height: 100%;
-      border-radius: 50%;
-      object-fit: cover;
-      object-position: center 34%;
+    .sound-button:hover {
+      background: #c91828;
     }
 
     .sound-button:focus-visible {
@@ -59,9 +55,9 @@
   <p>Luffy Is Great
    LUFFYYYY!!!</p>
 
-  <button class="sound-button" type="button" aria-label="Play sound"
+  <button class="sound-button" type="button" aria-label="Play Luffy sound"
     onclick="document.getElementById('sound').play()">
-    <img src="image.jpg" alt="">
+    Luffy
   </button>
   <audio id="sound" src="sound.mp3.mp3" preload="auto"></audio>
   <img src="image.jpg" alt="Luffy smiling under his straw hat">
